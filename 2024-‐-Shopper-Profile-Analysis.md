@@ -1,13 +1,14 @@
-# Question:
+# Question
 You are an analyst for a market research firm and have been given access to an excel workbook (“ECA_data.xlsx”) containing one spreadsheet. The spreadsheet contains profiling information of customers surveyed at a range of shopping malls in Singapore. Specifically, the six columns of data in the spreadsheet are as follows:
 
-Column       Description
-mall            Name of shopping mall
-store		Name of store
-citizenship	Citizenship status of survey respondent
-age		Age (in years) of survey respondent
-gender		Gender of survey respondent
-race		Race of survey respondent
+| **Column**    | **Description**                                             |
+|---------------|-------------------------------------------------------------|
+| mall          | Name of shopping mall                                       |
+| store         | Name of store                                               |
+| citizenship   | Citizenship status of survey respondent                     |
+| age           | Age (in years) of survey respondent                         |
+| gender        | Gender of survey respondent                                 |
+| race          | Race of survey respondent                                   |
 
 Each row of data describes one unique respondent in this survey. In total, there were 5,838 respondents who participated in this survey.
 
